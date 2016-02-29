@@ -1,6 +1,6 @@
 Webpack设置
 ---
-
+### 基本设置
 ```javascript
 const path = require('path');
 module.exports = {
@@ -17,7 +17,7 @@ module.exports = {
 }
 ```
 
-常用Loader
-style-loader\
-css-loader\
-babel-loader\
+#### 常用Loader
+- style-loader
+- css-loader
+- babel-loader

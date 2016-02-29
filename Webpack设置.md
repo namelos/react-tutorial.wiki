@@ -18,6 +18,6 @@ module.exports = {
 ```
 
 常用Loader
-style-loader
-css-loader
-babel-loader
+style-loader\
+css-loader\
+babel-loader\
